@@ -8,6 +8,8 @@ More information in [Espressif BBS](http://bbs.espressif.com/)
     
 * APIs of "esp_iot_rtos_sdk" are same as "esp_iot_sdk"   
    
+* Libs which are not open source in “[esp_iot_rtos_sdk_lib](https://github.com/espressif/esp_iot_rtos_sdk_lib)”  
+   
   
 ## Compile  
    
