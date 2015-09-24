@@ -38,3 +38,6 @@ make
 ```
 
 Then navigate to the free rtos sdk and run make ???
+
+
+HEY TIM READ DIS ONE!! : http://blog.the-jedi.co.uk/2015/02/14/esp8266-freertos-test/
