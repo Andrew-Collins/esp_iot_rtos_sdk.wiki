@@ -107,5 +107,3 @@ ttyUSB0 is typically the port it will be connected to, but if not, replace it wi
 
 Put it back into operating mode, and the onboard LED should be flashing, and if you connect and LED to GPIO2 it will too!
 
-
-HEY TIM READ DIS ONE!! : http://blog.the-jedi.co.uk/2015/02/14/esp8266-freertos-test/
