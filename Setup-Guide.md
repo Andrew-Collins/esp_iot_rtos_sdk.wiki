@@ -101,7 +101,7 @@ Now it is time to connect your board, and put it in programming mode. This basic
 
 Once you have it in programming mode, plug in your USB and run the following command, while in your esp_bin folder. 
 ```bash 
-python2.7 esptool.py -p /dev/ttyUSB0 write_flash 0x00000 boot.bin 0x01000 user.bin  
+sudo python2.7 esptool.py -p /dev/ttyUSB0 write_flash 0x00000 boot.bin 0x01000 user.bin  
 ```
 ttyUSB0 is typically the port it will be connected to, but if not, replace it with the actual port.
 
