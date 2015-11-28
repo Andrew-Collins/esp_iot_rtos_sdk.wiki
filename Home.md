@@ -24,5 +24,10 @@ using command： **./gen_misc.sh**
   
 * blank.bin, downloads to flash 0x7E000   
   
+#View UART
+Using GNU Screen:
+sudo screen /dev/ttyUSB0 baud_rate
 
+baud_rate is typically 9600 in our examples.
+ttyUSB0 can change depending on what usb devices you have plugged in, and in what order you did so, etc. 
    
