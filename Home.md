@@ -24,7 +24,7 @@ using command： **./gen_misc.sh**
   
 * blank.bin, downloads to flash 0x7E000   
   
-#View UART
+##View UART
 Using GNU Screen:
 sudo screen /dev/ttyUSB0 baud_rate
 
