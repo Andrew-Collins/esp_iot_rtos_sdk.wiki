@@ -37,7 +37,7 @@ Then navigate to the open sdk directory and run make:
 cd /your_path/esp-open-sdk
 make
 ```
-This will take up ~4.2GB, so make sure you have room. (Will test if you can do it with less space)
+This will take up ~4.2GB, so make sure you have room. (After this is unpacked you can delete everything bar the xtensa-lx106-elf folder)
 
 Once this is all done and dusted, clone this repo, as well as the esptool repo (https://github.com/themadinventor/esptool). For the esptool you will need Python2.7 and Pyserial installed. Once this is done you will need to edit to start exporting paths. 
 
