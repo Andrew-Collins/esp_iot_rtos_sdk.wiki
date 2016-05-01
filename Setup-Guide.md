@@ -69,6 +69,7 @@ Now to explain how this sdk actually compiles its code. The short answer is you 
 An empty version of this standard topology can be found in /your_path/esp_iot_rtos_sdk/examples/project_template/. Basically copy this folder to wherever, and when using it, user_main.c is your main file, local includes go in /include/ and I am not too sure about the library stuff yet. 
 
 Lets start with a blinking LED example. Navigate into rtos_apps/01blinky, and run ./gen_misc.sh. 
+
 OR if you can accept how the build system works, and just want to go with a preset that works, run ./build.sh. 
 
 Check that you have exported your paths correctly, then enter y. 
@@ -96,6 +97,8 @@ Change 'user1.1024.new.2' to whatever name the bin file actually is, but that is
 Once this has occurred you should have the esptool.py, boot.bin, and user.bin files in your esp_bin folder. Now it is time to flash the board. 
 
 #Flashing 
+NO NEED TO READ IF YOU ARE RUNNING THE BUILD SCRIPT
+
 Make sure you are in your esp_bin folder, and that you have recorded what addresses you are supposed to write your files too; typically though it will be boot.bin to 0x00000 and user.bin to 0x01000.
 
 Now it is time to connect your board, and put it in programming mode. This basically involves pulling the GPIO0 pin low, and resetting the board. The NodeMCU devkit v0.9 and up will do this automatically, but with the bareboards, instructions on how to do this can be found here: http://hackaday.com/2015/03/18/how-to-directly-program-an-inexpensive-esp8266-wifi-module/
