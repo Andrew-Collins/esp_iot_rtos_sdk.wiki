@@ -68,7 +68,9 @@ Now to explain how this sdk actually compiles its code. The short answer is you 
 
 An empty version of this standard topology can be found in /your_path/esp_iot_rtos_sdk/examples/project_template/. Basically copy this folder to wherever, and when using it, user_main.c is your main file, local includes go in /include/ and I am not too sure about the library stuff yet. 
 
-Lets start with a blinking LED example. Navigate into rtos_apps/01blinky, and run ./gen_misc.sh.
+Lets start with a blinking LED example. Navigate into rtos_apps/01blinky, and run ./gen_misc.sh. 
+OR if you can accept how the build system works, and just want to go with a preset that works, run ./build.sh. 
+
 Check that you have exported your paths correctly, then enter y. 
 The inputs I use for each step are as follows:
 Step2 : 1
